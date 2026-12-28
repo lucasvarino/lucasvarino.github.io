@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lucasvarino.github.io/sitemap.xml
