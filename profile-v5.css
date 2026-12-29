@@ -8,8 +8,7 @@ svg{width:1.14em;height:1.14em;stroke:currentColor;fill:none;stroke-width:1.9;st
 header{border-bottom:1px solid var(--rule)}
 header .wrap,nav,.brand,.links,.links a,.code,li{display:flex;align-items:center}
 header .wrap{min-height:78px;gap:36px}
-.brand{margin-right:auto;font:bold 1.32rem Georgia;gap:11px;letter-spacing:-.45px}
-.brand svg{color:var(--blue);width:34px;height:36px;stroke-width:2.6}
+.brand{margin-right:auto;font:bold 1.32rem Georgia;letter-spacing:-.45px}
 nav{gap:30px;font-size:.96rem}
 header a,h1,h2,h3,li{color:var(--ink)}
 nav a:hover{color:var(--blue)}
@@ -24,9 +23,8 @@ p{margin:0 0 12px}
 .links a,.code{gap:7px;font-size:1rem;font-weight:550}
 #wave{width:100%;height:84px;display:block;margin:4px 0 30px}
 h2{font-size:2rem;letter-spacing:-.75px;margin-bottom:24px}
-ul{display:flex;justify-content:space-between;list-style:none;margin:0 0 39px;padding:0 0 39px;border-bottom:1px solid var(--rule);gap:14px}
-li{gap:10px;font-size:1rem;font-weight:500;line-height:1.4}
-li svg{flex:none;width:29px;height:31px;color:var(--blue)}
+ul{display:grid;grid-template-columns:repeat(3,1fr);list-style:none;margin:0 0 39px;padding:0 0 39px;border-bottom:1px solid var(--rule);gap:14px}
+li{font-size:1rem;font-weight:500;line-height:1.4}
 article{display:grid;grid-template-columns:222px 1fr;gap:32px;align-items:start}
 #plot{width:100%;border-radius:7px;margin-top:5px}
 h3{margin:0 0 7px;font-size:1.18rem;line-height:1.4}
@@ -38,10 +36,11 @@ article p,#experience,#education{font-size:1rem}
 .job time{float:right;font-size:.92rem;color:#55667f}
 .job h3{font-size:1.06rem}
 footer.wrap{padding:24px 0 35px;font-size:.88rem}
-@media(max-width:950px){ul{display:grid;grid-template-columns:1fr 1fr;gap:23px}.intro{gap:35px;grid-template-columns:24% 1fr}nav{gap:18px}h1{font-size:2.5rem}}
-@media(max-width:760px){header .wrap{flex-wrap:wrap;gap:4px;padding:12px 0}nav{order:3;width:100%;justify-content:space-between;gap:4px;font-size:.88rem}.intro{display:block;padding:33px 0 5px}.intro img{width:142px;margin:0 auto 22px;display:block}h1{text-align:center;font-size:2.1rem}.links{justify-content:center;gap:18px}body{font-size:1rem}#wave{height:60px;margin:13px 0 20px}h2{font-size:1.75rem}article{display:flex;flex-direction:column;gap:19px}#plot{height:140px;margin:0}li{font-size:.95rem;flex-direction:column;align-items:start}ul{padding-bottom:28px;margin-bottom:27px}.job time{float:none;display:block;margin-bottom:5px}}
+@media(max-width:950px){ul{grid-template-columns:1fr 1fr}.intro{gap:35px;grid-template-columns:24% 1fr}nav{gap:18px}h1{font-size:2.5rem}}
+@media(max-width:760px){header .wrap{flex-wrap:wrap;gap:4px;padding:12px 0}nav{order:3;width:100%;justify-content:space-between;gap:4px;font-size:.88rem}.intro{display:block;padding:33px 0 5px}.intro img{width:142px;margin:0 auto 22px;display:block}h1{text-align:center;font-size:2.1rem}.links{justify-content:center;gap:18px}body{font-size:1rem}#wave{height:60px;margin:13px 0 20px}h2{font-size:1.75rem}article{display:flex;flex-direction:column;gap:19px}#plot{height:140px;margin:0}li{font-size:1rem}ul{padding-bottom:28px;margin-bottom:27px}.job time{float:none;display:block;margin-bottom:5px}}
 #about{scroll-margin-top:120px}
 .job{margin-bottom:30px}
 .job p{margin-bottom:8px}
 .job .stack{font-size:.96rem;color:var(--ink);font-weight:500}
 .stack strong{color:var(--blue);margin-right:.55rem}
+@media(max-width:540px){ul{grid-template-columns:1fr;gap:10px}}
